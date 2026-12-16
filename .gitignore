@@ -1,0 +1,25 @@
+# 大件与可重建物：不进版本库
+models/
+wheels/
+third_party/
+outputs/
+logs/
+backups/
+backup/
+backups_caller/
+backups_cards/
+backups_regression/
+backups_translator/
+archives/
+archive/
+*.tar.gz
+*.bundle
+*.pem
+*.key
+*.csv.bak
+
+# 凭证：硬禁
+data/model_credentials.json
+data/*credential*
+data/*secret*
+data/*token*
